@@ -1,4 +1,4 @@
-package com.osulaa.app_security.services;
+package com.osulaa.app_security.security;
 
 import java.util.List;
 
